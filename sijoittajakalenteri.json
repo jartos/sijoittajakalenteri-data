@@ -2,22 +2,11 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-01T01:18:14+00:00",
+  "nasdaq_helsinki": "2026-12-02T01:15:37+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-01T01:18:35+00:00"
+  "yhtiot": "2026-12-02T01:15:51+00:00"
  },
  "events": [
-  {
-   "event_key": "as-nio-tulos-2026-q3",
-   "company": "NIO",
-   "event_type": "tulos",
-   "region": "aasia",
-   "event_date": "2026-12-01",
-   "period": "Q3/2026",
-   "status": "vahvistettu",
-   "source": "ir_nio",
-   "origin": "yhtiot"
-  },
   {
    "event_key": "jp-tyottomyys-2026-12",
    "company": "Japanin työttömyys",
@@ -196,7 +185,7 @@
    "event_date": "2026-12-10",
    "period": "Liiketoimintakatsaus Q3/2026",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-01 08:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -662,7 +651,7 @@
    "event_date": "2027-01-28",
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
-   "announced": "2026-10-22 05:00:00 +0000",
+   "announced": "2026-12-01 06:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2877,6 +2866,16 @@
    "origin": "makro"
   },
   {
+   "event_key": "nokia-yhtiokokous-varsinainen-2027",
+   "company": "Nokia",
+   "event_type": "yhtiokokous",
+   "event_date": "2027-04-06",
+   "period": "Varsinainen yhtiökokous 2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-01 06:00:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
    "event_key": "qt-group-oyj-yhtiokokous-varsinainen-2027",
    "company": "Qt Group Oyj",
    "event_type": "yhtiokokous",
@@ -3410,6 +3409,16 @@
    "period": "Varsinainen yhtiökokous 2027",
    "status": "arvio",
    "announced": "2026-11-06 08:00:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "nokia-tulos-q1-2027",
+   "company": "Nokia",
+   "event_type": "tulos",
+   "event_date": "2027-04-22",
+   "period": "Osavuosikatsaus Q1/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-01 06:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -5594,6 +5603,16 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "nokia-tulos-h1-2027",
+   "company": "Nokia",
+   "event_type": "tulos",
+   "event_date": "2027-07-22",
+   "period": "Puolivuosikatsaus Q2/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-01 06:00:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
    "event_key": "nokian-tyres-plc-tulos-h1-2027",
    "company": "Nokian Tyres plc",
    "event_type": "tulos",
@@ -6841,6 +6860,16 @@
    "period": "Osavuosikatsaus Q3/2027",
    "status": "vahvistettu",
    "announced": "2026-10-22 05:35:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "nokia-tulos-q3-2027",
+   "company": "Nokia",
+   "event_type": "tulos",
+   "event_date": "2027-10-21",
+   "period": "Osavuosikatsaus Q3/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-01 06:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
