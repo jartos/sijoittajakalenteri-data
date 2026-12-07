@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-04T01:26:02+00:00",
+  "nasdaq_helsinki": "2026-12-07T01:04:07+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-04T01:26:15+00:00"
+  "yhtiot": "2026-12-07T01:04:23+00:00"
  },
  "events": [
   {
@@ -45,18 +45,6 @@
    "series": "ea_tyottomyys",
    "source": "eurostat",
    "origin": "makro"
-  },
-  {
-   "company": "Fiskars",
-   "status": "arvio",
-   "announced": "",
-   "event_type": "osinko",
-   "event_date": "2026-12-04",
-   "ex_date": "2026-12-04",
-   "period": "Osingon irtoamispäivä",
-   "payment_date": "2026-12-14",
-   "event_key": "fiskars-osinko-2026-12-04",
-   "origin": "nasdaq_helsinki"
   },
   {
    "event_key": "ea-vahittais-2026-12",
