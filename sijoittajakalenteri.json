@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-07T01:04:07+00:00",
+  "nasdaq_helsinki": "2026-12-08T01:04:05+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-07T01:04:23+00:00"
+  "yhtiot": "2026-12-08T01:04:24+00:00"
  },
  "events": [
   {
@@ -71,16 +71,6 @@
    "series": "us_tyollisyys",
    "source": "bls_empsit",
    "origin": "makro"
-  },
-  {
-   "event_key": "aspo-yhtiokokous-ylimaarainen-2026-12-07",
-   "company": "Aspo",
-   "event_type": "yhtiokokous",
-   "event_date": "2026-12-07",
-   "period": "Ylimääräinen yhtiökokous 2026",
-   "status": "vahvistettu",
-   "announced": "2026-11-20 13:00:00 +0000",
-   "origin": "nasdaq_helsinki"
   },
   {
    "event_key": "us-adbe-tulos-2026-fy",
@@ -176,6 +166,17 @@
    "series": "fi_teollisuus",
    "source": "tilastokeskus",
    "origin": "makro"
+  },
+  {
+   "event_key": "us-orcl-tulos-2027-q2",
+   "company": "Oracle",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2026-12-14",
+   "period": "Q2, tilikausi 2027",
+   "status": "vahvistettu",
+   "source": "q4_orcl",
+   "origin": "yhtiot"
   },
   {
    "event_key": "fi-inflaatio-2026-12",
