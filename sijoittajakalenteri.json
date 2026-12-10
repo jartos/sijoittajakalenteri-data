@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-09T01:03:53+00:00",
+  "nasdaq_helsinki": "2026-12-10T01:09:55+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-09T01:04:12+00:00"
+  "yhtiot": "2026-12-10T01:10:08+00:00"
  },
  "events": [
   {
@@ -71,28 +71,6 @@
    "series": "us_tyollisyys",
    "source": "bls_empsit",
    "origin": "makro"
-  },
-  {
-   "event_key": "us-adbe-tulos-2026-fy",
-   "company": "Adobe",
-   "event_type": "tulos",
-   "region": "usa",
-   "event_date": "2026-12-09",
-   "period": "Koko vuosi 2026",
-   "status": "vahvistettu",
-   "source": "ir_adbe",
-   "origin": "yhtiot"
-  },
-  {
-   "event_key": "us-avgo-tulos-2026-q4",
-   "company": "Broadcom",
-   "event_type": "tulos",
-   "region": "usa",
-   "event_date": "2026-12-09",
-   "period": "Q4/2026",
-   "status": "vahvistettu",
-   "source": "ir_avgo",
-   "origin": "yhtiot"
   },
   {
    "event_key": "fed-2026-12",
