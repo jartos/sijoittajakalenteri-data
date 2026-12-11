@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-10T01:09:55+00:00",
+  "nasdaq_helsinki": "2026-12-11T01:08:57+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-10T01:10:08+00:00"
+  "yhtiot": "2026-12-11T01:09:14+00:00"
  },
  "events": [
   {
@@ -97,27 +97,6 @@
    "series": "cn_cpi",
    "source": "nbs",
    "origin": "makro"
-  },
-  {
-   "event_key": "us-cost-tulos-2027-q1",
-   "company": "Costco",
-   "event_type": "tulos",
-   "region": "usa",
-   "event_date": "2026-12-10",
-   "period": "Q1/2027",
-   "status": "vahvistettu",
-   "source": "q4_cost",
-   "origin": "yhtiot"
-  },
-  {
-   "event_key": "puuilo-oyj-tulos-q3-2026",
-   "company": "Puuilo Oyj",
-   "event_type": "tulos",
-   "event_date": "2026-12-10",
-   "period": "Liiketoimintakatsaus Q3/2026",
-   "status": "vahvistettu",
-   "announced": "2026-12-01 08:00:00 +0000",
-   "origin": "nasdaq_helsinki"
   },
   {
    "event_key": "us-cpi-2026-12",
@@ -217,6 +196,17 @@
    "series": "cn_talous",
    "source": "nbs",
    "origin": "makro"
+  },
+  {
+   "event_key": "us-mu-tulos-2026-12-17",
+   "company": "Micron",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2026-12-17",
+   "period": "",
+   "status": "vahvistettu",
+   "source": "q4_mu",
+   "origin": "yhtiot"
   },
   {
    "event_key": "us-nke-tulos-2027-q2",
@@ -1511,7 +1501,7 @@
    "event_date": "2027-02-16",
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
-   "announced": "2026-10-20 12:00:00 +0000",
+   "announced": "2026-12-10 13:50:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2414,8 +2404,8 @@
    "event_type": "yhtiokokous",
    "event_date": "2027-03-23",
    "period": "Varsinainen yhtiökokous 2027",
-   "status": "vahvistettu",
-   "announced": "",
+   "status": "arvio",
+   "announced": "2026-12-10 12:30:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -4697,7 +4687,7 @@
    "event_date": "2027-05-13",
    "period": "Varsinainen yhtiökokous 2027",
    "status": "arvio",
-   "announced": "",
+   "announced": "2026-12-10 06:30:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -8119,7 +8109,7 @@
    "event_date": "2027-12-10",
    "period": "Liiketoimintakatsaus Q3/2027",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-10 06:30:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
