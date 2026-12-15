@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-14T01:12:15+00:00",
+  "nasdaq_helsinki": "2026-12-15T01:08:19+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-14T01:12:36+00:00"
+  "yhtiot": "2026-12-15T01:08:32+00:00"
  },
  "events": [
   {
@@ -123,17 +123,6 @@
    "series": "fi_teollisuus",
    "source": "tilastokeskus",
    "origin": "makro"
-  },
-  {
-   "event_key": "us-orcl-tulos-2027-q2",
-   "company": "Oracle",
-   "event_type": "tulos",
-   "region": "usa",
-   "event_date": "2026-12-14",
-   "period": "Q2, tilikausi 2027",
-   "status": "vahvistettu",
-   "source": "q4_orcl",
-   "origin": "yhtiot"
   },
   {
    "event_key": "fi-inflaatio-2026-12",
@@ -412,6 +401,17 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "us-ms-tulos-2026-q4",
+   "company": "Morgan Stanley",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2027-01-14",
+   "period": "Q4/2026",
+   "status": "vahvistettu",
+   "source": "ir_ms",
+   "origin": "yhtiot"
+  },
+  {
    "event_key": "us-wfc-tulos-2026-q4",
    "company": "Wells Fargo",
    "event_type": "tulos",
@@ -449,6 +449,17 @@
    "origin": "makro"
   },
   {
+   "event_key": "us-bac-tulos-2026-q4",
+   "company": "Bank of America",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2027-01-15",
+   "period": "Q4/2026",
+   "status": "vahvistettu",
+   "source": "ir_bac",
+   "origin": "yhtiot"
+  },
+  {
    "event_key": "us-vahittais-2027-01",
    "company": "Yhdysvaltain vähittäiskauppa",
    "event_type": "makro",
@@ -460,6 +471,17 @@
    "series": "us_vahittais",
    "source": "census",
    "origin": "makro"
+  },
+  {
+   "event_key": "us-nflx-tulos-2026-q4",
+   "company": "Netflix",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2027-01-21",
+   "period": "Q4/2026",
+   "status": "vahvistettu",
+   "source": "q4_nflx",
+   "origin": "yhtiot"
   },
   {
    "event_key": "eu-inve-tulos-2026-fy",
@@ -528,6 +550,17 @@
    "period": "Q4/2026",
    "status": "vahvistettu",
    "source": "ir_asml",
+   "origin": "yhtiot"
+  },
+  {
+   "event_key": "us-t-tulos-2026-q4",
+   "company": "AT&T",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2027-01-27",
+   "period": "Q4/2026",
+   "status": "vahvistettu",
+   "source": "ir_t",
    "origin": "yhtiot"
   },
   {
@@ -605,6 +638,17 @@
    "period": "Koko vuosi 2026",
    "status": "vahvistettu",
    "source": "ir_rog",
+   "origin": "yhtiot"
+  },
+  {
+   "event_key": "eu-sap-tulos-2026-fy",
+   "company": "SAP",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-01-28",
+   "period": "Koko vuosi 2026",
+   "status": "vahvistettu",
+   "source": "ir_sap",
    "origin": "yhtiot"
   },
   {
@@ -997,6 +1041,17 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "eu-azn-tulos-2026-fy",
+   "company": "AstraZeneca",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-02-09",
+   "period": "Koko vuosi 2026",
+   "status": "vahvistettu",
+   "source": "ir_azn",
+   "origin": "yhtiot"
+  },
+  {
    "company": "Elisa",
    "status": "arvio",
    "announced": "",
@@ -1118,6 +1173,17 @@
    "status": "vahvistettu",
    "announced": "2026-11-03 05:55:00 +0000",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "us-pep-tulos-2026-q4",
+   "company": "PepsiCo",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2027-02-10",
+   "period": "Q4/2026",
+   "status": "vahvistettu",
+   "source": "ir_pep",
+   "origin": "yhtiot"
   },
   {
    "event_key": "raisio-tulos-fy-2026",
@@ -1914,6 +1980,17 @@
    "status": "vahvistettu",
    "announced": "2026-10-21 06:45:00 +0000",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "eu-dte-tulos-2026-fy",
+   "company": "Deutsche Telekom",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-02-25",
+   "period": "Koko vuosi 2026",
+   "status": "vahvistettu",
+   "source": "ir_dte",
+   "origin": "yhtiot"
   },
   {
    "event_key": "gofore-oyj-tulos-fy-2026",
@@ -2887,8 +2964,8 @@
    "event_type": "yhtiokokous",
    "event_date": "2027-04-07",
    "period": "Varsinainen yhtiökokous 2027",
-   "status": "arvio",
-   "announced": "",
+   "status": "vahvistettu",
+   "announced": "2026-12-14 13:30:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2970,6 +3047,17 @@
    "status": "arvio",
    "announced": "",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "us-jpm-tulos-2027-q1",
+   "company": "JPMorgan Chase",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2027-04-13",
+   "period": "Q1/2027",
+   "status": "vahvistettu",
+   "source": "ir_jpm",
+   "origin": "yhtiot"
   },
   {
    "event_key": "relais-group-oyj-yhtiokokous-varsinainen-2027",
@@ -3340,8 +3428,8 @@
    "event_type": "yhtiokokous",
    "event_date": "2027-04-22",
    "period": "Varsinainen yhtiökokous 2027",
-   "status": "arvio",
-   "announced": "",
+   "status": "vahvistettu",
+   "announced": "2026-12-14 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -3433,6 +3521,17 @@
    "period": "Q1/2027",
    "status": "vahvistettu",
    "source": "ir_rog",
+   "origin": "yhtiot"
+  },
+  {
+   "event_key": "eu-sap-tulos-2027-q1",
+   "company": "SAP",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-04-22",
+   "period": "Q1/2027",
+   "status": "vahvistettu",
+   "source": "ir_sap",
    "origin": "yhtiot"
   },
   {
@@ -5403,6 +5502,17 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "eu-sap-tulos-2027-q2",
+   "company": "SAP",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-07-21",
+   "period": "Q2/2027",
+   "status": "vahvistettu",
+   "source": "ir_sap",
+   "origin": "yhtiot"
+  },
+  {
    "event_key": "ssab-ab-tulos-h1-2027",
    "company": "SSAB AB",
    "event_type": "tulos",
@@ -6854,6 +6964,17 @@
    "period": "Q3/2027",
    "status": "vahvistettu",
    "source": "ir_rog",
+   "origin": "yhtiot"
+  },
+  {
+   "event_key": "eu-sap-tulos-2027-q3",
+   "company": "SAP",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-10-21",
+   "period": "Q3/2027",
+   "status": "vahvistettu",
+   "source": "ir_sap",
    "origin": "yhtiot"
   },
   {
