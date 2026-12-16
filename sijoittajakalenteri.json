@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-15T01:08:19+00:00",
+  "nasdaq_helsinki": "2026-12-16T01:03:16+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-15T01:08:32+00:00"
+  "yhtiot": "2026-12-16T01:03:34+00:00"
  },
  "events": [
   {
@@ -136,16 +136,6 @@
    "series": "fi_inflaatio",
    "source": "tilastokeskus",
    "origin": "makro"
-  },
-  {
-   "event_key": "stora-enso-oyj-yhtiokokous-ylimaarainen-2026-12-15",
-   "company": "Stora Enso Oyj",
-   "event_type": "yhtiokokous",
-   "event_date": "2026-12-15",
-   "period": "Ylimääräinen yhtiökokous 2026",
-   "status": "vahvistettu",
-   "announced": "2026-11-23 07:00:00 +0000",
-   "origin": "nasdaq_helsinki"
   },
   {
    "event_key": "ea-teollisuus-2026-12",
