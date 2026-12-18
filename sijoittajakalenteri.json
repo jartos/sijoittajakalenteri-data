@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-17T01:03:34+00:00",
+  "nasdaq_helsinki": "2026-12-18T01:03:12+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-17T01:03:52+00:00"
+  "yhtiot": "2026-12-18T01:03:26+00:00"
  },
  "events": [
   {
@@ -175,28 +175,6 @@
    "series": "cn_talous",
    "source": "nbs",
    "origin": "makro"
-  },
-  {
-   "event_key": "us-mu-tulos-2026-12-17",
-   "company": "Micron",
-   "event_type": "tulos",
-   "region": "usa",
-   "event_date": "2026-12-17",
-   "period": "",
-   "status": "vahvistettu",
-   "source": "q4_mu",
-   "origin": "yhtiot"
-  },
-  {
-   "event_key": "us-nke-tulos-2027-q2",
-   "company": "Nike",
-   "event_type": "tulos",
-   "region": "usa",
-   "event_date": "2026-12-17",
-   "period": "Q2, tilikausi 2027",
-   "status": "vahvistettu",
-   "source": "ir_nke",
-   "origin": "yhtiot"
   },
   {
    "event_key": "boe-2026-12",
@@ -1213,7 +1191,7 @@
    "event_date": "2027-02-11",
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-17 11:15:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -1894,7 +1872,7 @@
    "event_date": "2027-02-19",
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -1904,7 +1882,7 @@
    "event_date": "2027-02-19",
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2305,7 +2283,7 @@
    "event_date": "2027-03-16",
    "period": "Varsinainen yhtiökokous 2027",
    "status": "vahvistettu",
-   "announced": "2026-10-27 06:00:00 +0000",
+   "announced": "2026-12-17 15:30:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2371,7 +2349,7 @@
    "event_date": "2027-03-18",
    "period": "Varsinainen yhtiökokous 2027",
    "status": "vahvistettu",
-   "announced": "2026-10-27 07:00:00 +0000",
+   "announced": "2026-12-17 07:30:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2673,7 +2651,7 @@
    "event_date": "2027-03-31",
    "period": "Varsinainen yhtiökokous 2027",
    "status": "arvio",
-   "announced": "2026-10-28 07:00:00 +0000",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2944,8 +2922,8 @@
    "event_type": "yhtiokokous",
    "event_date": "2027-04-07",
    "period": "Varsinainen yhtiökokous 2027",
-   "status": "arvio",
-   "announced": "",
+   "status": "vahvistettu",
+   "announced": "2026-12-17 12:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -3113,6 +3091,16 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "viking-line-tulos-q1-2027",
+   "company": "Viking Line",
+   "event_type": "tulos",
+   "event_date": "2027-04-14",
+   "period": "Liiketoimintakatsaus Q1/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-17 07:00:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
    "event_key": "us-ppi-2027-04",
    "company": "Yhdysvaltain tuottajahinnat (PPI)",
    "event_type": "makro",
@@ -3173,6 +3161,16 @@
    "period": "Varsinainen yhtiökokous 2027",
    "status": "arvio",
    "announced": "2026-10-28 11:40:09 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "viking-line-yhtiokokous-varsinainen-2027",
+   "company": "Viking Line",
+   "event_type": "yhtiokokous",
+   "event_date": "2027-04-15",
+   "period": "Varsinainen yhtiökokous 2027",
+   "status": "arvio",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -3477,9 +3475,9 @@
    "company": "QPR Software",
    "event_type": "tulos",
    "event_date": "2027-04-22",
-   "period": "Osavuosikatsaus Q1/2027",
+   "period": "Liiketoimintakatsaus Q1/2027",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -4874,6 +4872,16 @@
    "origin": "makro"
   },
   {
+   "event_key": "qpr-software-yhtiokokous-varsinainen-2027",
+   "company": "QPR Software",
+   "event_type": "yhtiokokous",
+   "event_date": "2027-05-19",
+   "period": "Varsinainen yhtiökokous 2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-17 07:00:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
    "company": "Mandatum Oyj",
    "status": "arvio",
    "announced": "",
@@ -4882,16 +4890,6 @@
    "ex_date": "2027-05-21",
    "period": "Osingon irtoamispäivä",
    "event_key": "mandatum-oyj-osinko-2027-05-21",
-   "origin": "nasdaq_helsinki"
-  },
-  {
-   "event_key": "qpr-software-yhtiokokous-varsinainen-2027",
-   "company": "QPR Software",
-   "event_type": "yhtiokokous",
-   "event_date": "2027-05-25",
-   "period": "Varsinainen yhtiökokous 2027",
-   "status": "arvio",
-   "announced": "",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -5312,6 +5310,16 @@
    "period": "Puolivuosikatsaus H1/2027",
    "status": "vahvistettu",
    "announced": "2026-10-21 06:05:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "viking-line-tulos-h1-2027",
+   "company": "Viking Line",
+   "event_type": "tulos",
+   "event_date": "2027-07-16",
+   "period": "Puolivuosikatsaus H1/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -6347,7 +6355,7 @@
    "event_date": "2027-08-13",
    "period": "Puolivuosikatsaus H1/2027",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -7343,6 +7351,16 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "viking-line-tulos-q3-2027",
+   "company": "Viking Line",
+   "event_type": "tulos",
+   "event_date": "2027-10-27",
+   "period": "Liiketoimintakatsaus Q3/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-17 07:00:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
    "event_key": "fed-2027-10",
    "company": "Fedin korkopäätös",
    "event_type": "korko",
@@ -7707,9 +7725,9 @@
    "company": "QPR Software",
    "event_type": "tulos",
    "event_date": "2027-10-29",
-   "period": "Osavuosikatsaus Q3/2027",
+   "period": "Liiketoimintakatsaus Q3/2027",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -8242,6 +8260,16 @@
    "period": "Tilinpäätöstiedote 2027",
    "status": "vahvistettu",
    "announced": "",
+   "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "viking-line-tulos-fy-2027",
+   "company": "Viking Line",
+   "event_type": "tulos",
+   "event_date": "2028-02-18",
+   "period": "Tilinpäätöstiedote 2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-17 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   }
  ]
