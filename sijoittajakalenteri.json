@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-18T01:03:12+00:00",
+  "nasdaq_helsinki": "2026-12-21T01:08:02+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-18T01:03:26+00:00"
+  "yhtiot": "2026-12-21T01:08:12+00:00"
  },
  "events": [
   {
@@ -628,6 +628,17 @@
    "status": "vahvistettu",
    "announced": "",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "us-axp-tulos-2026-q4",
+   "company": "American Express",
+   "event_type": "tulos",
+   "region": "usa",
+   "event_date": "2027-01-29",
+   "period": "Q4/2026",
+   "status": "vahvistettu",
+   "source": "q4_axp",
+   "origin": "yhtiot"
   },
   {
    "event_key": "elisa-tulos-fy-2026",
