@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-22T01:03:57+00:00",
+  "nasdaq_helsinki": "2026-12-23T01:03:23+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-22T01:04:16+00:00"
+  "yhtiot": "2026-12-23T01:03:38+00:00"
  },
  "events": [
   {
@@ -1387,7 +1387,7 @@
    "event_date": "2027-02-12",
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
-   "announced": "2026-11-18 12:15:00 +0000",
+   "announced": "2026-12-22 12:41:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2984,7 +2984,7 @@
    "event_date": "2027-04-08",
    "period": "Varsinainen yhtiökokous 2027",
    "status": "arvio",
-   "announced": "2026-10-28 10:15:00 +0000",
+   "announced": "2026-12-22 15:25:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -3259,6 +3259,17 @@
    "status": "vahvistettu",
    "announced": "",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "eu-inve-tulos-2027-q1",
+   "company": "Investor AB",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-04-20",
+   "period": "Q1/2027",
+   "status": "vahvistettu",
+   "source": "ir_inve",
+   "origin": "yhtiot"
   },
   {
    "event_key": "ponsse-oyj-tulos-q1-2027",
@@ -5262,6 +5273,17 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "eu-inve-tulos-2027-q2",
+   "company": "Investor AB",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-07-16",
+   "period": "Q2/2027",
+   "status": "vahvistettu",
+   "source": "ir_inve",
+   "origin": "yhtiot"
+  },
+  {
    "event_key": "kemira-oyj-tulos-q3-2027",
    "company": "Kemira Oyj",
    "event_type": "tulos",
@@ -6912,6 +6934,17 @@
    "period": "Q3/2027",
    "status": "vahvistettu",
    "source": "ir_dnb",
+   "origin": "yhtiot"
+  },
+  {
+   "event_key": "eu-inve-tulos-2027-q3",
+   "company": "Investor AB",
+   "event_type": "tulos",
+   "region": "eurooppa",
+   "event_date": "2027-10-20",
+   "period": "Q3/2027",
+   "status": "vahvistettu",
+   "source": "ir_inve",
    "origin": "yhtiot"
   },
   {
