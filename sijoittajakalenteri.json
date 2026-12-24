@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-23T01:03:23+00:00",
+  "nasdaq_helsinki": "2026-12-24T01:03:24+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-23T01:03:38+00:00"
+  "yhtiot": "2026-12-24T01:03:42+00:00"
  },
  "events": [
   {
@@ -2601,8 +2601,8 @@
    "event_type": "yhtiokokous",
    "event_date": "2027-03-24",
    "period": "Varsinainen yhtiökokous 2027",
-   "status": "arvio",
-   "announced": "",
+   "status": "vahvistettu",
+   "announced": "2026-12-23 10:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
