@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-24T01:03:24+00:00",
+  "nasdaq_helsinki": "2026-12-25T01:03:30+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-24T01:03:42+00:00"
+  "yhtiot": "2026-12-25T01:03:51+00:00"
  },
  "events": [
   {
