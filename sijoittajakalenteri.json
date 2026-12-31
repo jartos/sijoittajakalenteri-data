@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-30T01:03:31+00:00",
+  "nasdaq_helsinki": "2026-12-31T01:03:20+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-30T01:03:45+00:00"
+  "yhtiot": "2026-12-31T01:03:33+00:00"
  },
  "events": [
   {
@@ -1742,7 +1742,7 @@
    "event_date": "2027-02-18",
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-30 17:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
