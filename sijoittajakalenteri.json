@@ -3,283 +3,10 @@
  "schema_version": 1,
  "haettu": {
   "nasdaq_helsinki": "2027-01-01T01:03:28+00:00",
-  "makro": "2026-12-01T03:11:31+00:00",
+  "makro": "2027-01-01T03:07:55+00:00",
   "yhtiot": "2027-01-01T01:03:43+00:00"
  },
  "events": [
-  {
-   "event_key": "jp-tyottomyys-2026-12",
-   "company": "Japanin työttömyys",
-   "event_type": "makro",
-   "region": "aasia",
-   "event_date": "2026-12-01",
-   "event_time": "1.30",
-   "period": "Lokakuu 2026",
-   "status": "vahvistettu",
-   "series": "jp_tyottomyys",
-   "source": "jp_tyottomyys",
-   "origin": "makro"
-  },
-  {
-   "event_key": "ea-inflaatio-2026-12",
-   "company": "Euroalueen inflaatio, ennakko",
-   "event_type": "makro",
-   "region": "eurooppa",
-   "event_date": "2026-12-01",
-   "event_time": "12.00",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "ea_inflaatio",
-   "source": "eurostat",
-   "origin": "makro"
-  },
-  {
-   "event_key": "ea-tyottomyys-2026-12",
-   "company": "Euroalueen työttömyys",
-   "event_type": "makro",
-   "region": "eurooppa",
-   "event_date": "2026-12-02",
-   "event_time": "12.00",
-   "period": "Lokakuu 2026",
-   "status": "vahvistettu",
-   "series": "ea_tyottomyys",
-   "source": "eurostat",
-   "origin": "makro"
-  },
-  {
-   "event_key": "ea-vahittais-2026-12",
-   "company": "Euroalueen vähittäiskauppa",
-   "event_type": "makro",
-   "region": "eurooppa",
-   "event_date": "2026-12-04",
-   "event_time": "12.00",
-   "period": "Lokakuu 2026",
-   "status": "vahvistettu",
-   "series": "ea_vahittais",
-   "source": "eurostat",
-   "origin": "makro"
-  },
-  {
-   "event_key": "us-tyollisyys-2026-12",
-   "company": "Yhdysvaltain työllisyysraportti",
-   "event_type": "makro",
-   "region": "usa",
-   "event_date": "2026-12-04",
-   "event_time": "15.30",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "us_tyollisyys",
-   "source": "bls_empsit",
-   "origin": "makro"
-  },
-  {
-   "event_key": "fed-2026-12",
-   "company": "Fedin korkopäätös",
-   "event_type": "korko",
-   "region": "usa",
-   "event_date": "2026-12-09",
-   "event_time": "21.00",
-   "period": "Ohjauskorko ja lehdistötilaisuus",
-   "status": "vahvistettu",
-   "series": "fed",
-   "source": "fed",
-   "origin": "makro"
-  },
-  {
-   "event_key": "cn-cpi-2026-12",
-   "company": "Kiinan kuluttajahinnat",
-   "event_type": "makro",
-   "region": "aasia",
-   "event_date": "2026-12-09",
-   "event_time": "3.30",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "cn_cpi",
-   "source": "nbs",
-   "origin": "makro"
-  },
-  {
-   "event_key": "us-cpi-2026-12",
-   "company": "Yhdysvaltain kuluttajahinnat (CPI)",
-   "event_type": "makro",
-   "region": "usa",
-   "event_date": "2026-12-10",
-   "event_time": "15.30",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "us_cpi",
-   "source": "bls_cpi",
-   "origin": "makro"
-  },
-  {
-   "event_key": "fi-teollisuus-2026-12",
-   "company": "Suomen teollisuustuotanto",
-   "event_type": "makro",
-   "region": "eurooppa",
-   "event_date": "2026-12-10",
-   "event_time": "8.00",
-   "period": "Lokakuu 2026",
-   "status": "vahvistettu",
-   "series": "fi_teollisuus",
-   "source": "tilastokeskus",
-   "origin": "makro"
-  },
-  {
-   "event_key": "fi-inflaatio-2026-12",
-   "company": "Suomen kuluttajahinnat",
-   "event_type": "makro",
-   "region": "eurooppa",
-   "event_date": "2026-12-14",
-   "event_time": "8.00",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "fi_inflaatio",
-   "source": "tilastokeskus",
-   "origin": "makro"
-  },
-  {
-   "event_key": "ea-teollisuus-2026-12",
-   "company": "Euroalueen teollisuustuotanto",
-   "event_type": "makro",
-   "region": "eurooppa",
-   "event_date": "2026-12-15",
-   "event_time": "12.00",
-   "period": "Lokakuu 2026",
-   "status": "vahvistettu",
-   "series": "ea_teollisuus",
-   "source": "eurostat",
-   "origin": "makro"
-  },
-  {
-   "event_key": "us-ppi-2026-12",
-   "company": "Yhdysvaltain tuottajahinnat (PPI)",
-   "event_type": "makro",
-   "region": "usa",
-   "event_date": "2026-12-15",
-   "event_time": "15.30",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "us_ppi",
-   "source": "bls_ppi",
-   "origin": "makro"
-  },
-  {
-   "event_key": "cn-talous-2026-12",
-   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
-   "event_type": "makro",
-   "region": "aasia",
-   "event_date": "2026-12-15",
-   "event_time": "4.00",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "cn_talous",
-   "source": "nbs",
-   "origin": "makro"
-  },
-  {
-   "event_key": "boe-2026-12",
-   "company": "Englannin pankin korkopäätös",
-   "event_type": "korko",
-   "region": "eurooppa",
-   "event_date": "2026-12-17",
-   "event_time": "14.00",
-   "period": "Ohjauskorko",
-   "status": "vahvistettu",
-   "series": "boe",
-   "source": "boe",
-   "origin": "makro"
-  },
-  {
-   "event_key": "ekp-2026-12",
-   "company": "EKP:n korkopäätös",
-   "event_type": "korko",
-   "region": "eurooppa",
-   "event_date": "2026-12-17",
-   "event_time": "15.15",
-   "period": "Ohjauskorot ja lehdistötilaisuus",
-   "status": "vahvistettu",
-   "series": "ekp",
-   "source": "ekp",
-   "origin": "makro"
-  },
-  {
-   "event_key": "boj-2026-12",
-   "company": "Japanin keskuspankin korkopäätös",
-   "event_type": "korko",
-   "region": "aasia",
-   "event_date": "2026-12-18",
-   "event_time": "",
-   "period": "Ohjauskorko",
-   "status": "vahvistettu",
-   "series": "boj",
-   "source": "boj",
-   "origin": "makro"
-  },
-  {
-   "event_key": "jp-cpi-2026-12",
-   "company": "Japanin kuluttajahinnat",
-   "event_type": "makro",
-   "region": "aasia",
-   "event_date": "2026-12-18",
-   "event_time": "1.30",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "jp_cpi",
-   "source": "jp_cpi",
-   "origin": "makro"
-  },
-  {
-   "event_key": "fi-tyottomyys-2026-12",
-   "company": "Suomen työttömyys (työvoimatutkimus)",
-   "event_type": "makro",
-   "region": "eurooppa",
-   "event_date": "2026-12-22",
-   "event_time": "8.00",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "fi_tyottomyys",
-   "source": "tilastokeskus",
-   "origin": "makro"
-  },
-  {
-   "event_key": "us-bkt-2026-12",
-   "company": "Yhdysvaltain BKT",
-   "event_type": "makro",
-   "region": "usa",
-   "event_date": "2026-12-23",
-   "event_time": "15.30",
-   "period": "Q3/2026",
-   "status": "vahvistettu",
-   "series": "us_bkt",
-   "source": "bea",
-   "origin": "makro"
-  },
-  {
-   "event_key": "us-pce-2026-12",
-   "company": "Yhdysvaltain PCE-hinnat ja kulutus",
-   "event_type": "makro",
-   "region": "usa",
-   "event_date": "2026-12-23",
-   "event_time": "15.30",
-   "period": "Marraskuu 2026",
-   "status": "vahvistettu",
-   "series": "us_pce",
-   "source": "bea",
-   "origin": "makro"
-  },
-  {
-   "event_key": "cn-pmi-2026-12",
-   "company": "Kiinan ostopäällikköindeksi (NBS)",
-   "event_type": "makro",
-   "region": "aasia",
-   "event_date": "2026-12-31",
-   "event_time": "3.30",
-   "period": "Joulukuu 2026",
-   "status": "vahvistettu",
-   "series": "cn_pmi",
-   "source": "nbs",
-   "origin": "makro"
-  },
   {
    "event_key": "ea-inflaatio-2027-01",
    "company": "Euroalueen inflaatio, ennakko",
@@ -330,6 +57,32 @@
    "status": "vahvistettu",
    "series": "us_tyollisyys",
    "source": "bls_empsit",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-teollisuus-2027-01",
+   "company": "Suomen teollisuustuotanto",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-01-08",
+   "event_time": "8.00",
+   "period": "Marraskuu 2026",
+   "status": "vahvistettu",
+   "series": "fi_teollisuus",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-cpi-2027-01",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-01-09",
+   "event_time": "3.30",
+   "period": "Joulukuu 2026",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -417,6 +170,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-01",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-01-14",
+   "event_time": "8.00",
+   "period": "Joulukuu 2026",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "us-bac-tulos-2026-q4",
    "company": "Bank of America",
    "event_type": "tulos",
@@ -438,6 +204,19 @@
    "status": "vahvistettu",
    "series": "us_vahittais",
    "source": "census",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-talous-2027-01",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-01-18",
+   "event_time": "4.00",
+   "period": "Q4/2026",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -630,6 +409,19 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "fi-tyottomyys-2027-01",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-01-28",
+   "event_time": "8.00",
+   "period": "Joulukuu 2026",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "us-axp-tulos-2026-q4",
    "company": "American Express",
    "event_type": "tulos",
@@ -684,6 +476,19 @@
    "status": "vahvistettu",
    "series": "ea_bkt",
    "source": "eurostat",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-01",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-01-31",
+   "event_time": "3.30",
+   "period": "Tammikuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -1186,6 +991,19 @@
    "origin": "yhtiot"
   },
   {
+   "event_key": "fi-teollisuus-2027-02",
+   "company": "Suomen teollisuustuotanto",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-02-10",
+   "event_time": "8.00",
+   "period": "Joulukuu 2026",
+   "status": "vahvistettu",
+   "series": "fi_teollisuus",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "capman-tulos-fy-2026",
    "company": "CapMan",
    "event_type": "tulos",
@@ -1571,6 +1389,19 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "cn-cpi-2027-02",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-02-16",
+   "event_time": "3.30",
+   "period": "Tammikuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "bonum-pankki-oyj-tulos-fy-2026",
    "company": "Bonum Pankki Oyj",
    "event_type": "tulos",
@@ -1910,6 +1741,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-02",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-02-19",
+   "event_time": "8.00",
+   "period": "Tammikuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "aspocomp-group-oyj-tulos-fy-2026",
    "company": "Aspocomp Group Oyj",
    "event_type": "tulos",
@@ -2012,6 +1856,19 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "fi-tyottomyys-2027-02",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-02-25",
+   "event_time": "8.00",
+   "period": "Tammikuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "pohjolan-voima-oyj-tulos-fy-2026",
    "company": "Pohjolan Voima Oyj",
    "event_type": "tulos",
@@ -2040,6 +1897,32 @@
    "status": "vahvistettu",
    "announced": "2026-11-11 07:15:00 +0000",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "fi-bkt-2027-02",
+   "company": "Suomen BKT",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-02-26",
+   "event_time": "8.00",
+   "period": "Q4/2026",
+   "status": "vahvistettu",
+   "series": "fi_bkt",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-03",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-03-01",
+   "event_time": "3.30",
+   "period": "Helmikuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
+   "origin": "makro"
   },
   {
    "event_key": "kamux-oyj-tulos-fy-2026",
@@ -2221,6 +2104,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "cn-cpi-2027-03",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-03-10",
+   "event_time": "3.30",
+   "period": "Helmikuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "evli-oyj-yhtiokokous-varsinainen-2027",
    "company": "Evli Oyj",
    "event_type": "yhtiokokous",
@@ -2288,6 +2184,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-03",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-03-15",
+   "event_time": "8.00",
+   "period": "Helmikuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "posti-group-oyj-yhtiokokous-varsinainen-2027",
    "company": "Posti Group Oyj",
    "event_type": "yhtiokokous",
@@ -2318,6 +2227,19 @@
    "status": "vahvistettu",
    "series": "us_vahittais",
    "source": "census",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-talous-2027-03",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-03-16",
+   "event_time": "4.00",
+   "period": "Helmikuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -2554,6 +2476,19 @@
    "status": "vahvistettu",
    "announced": "",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "fi-tyottomyys-2027-03",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-03-23",
+   "event_time": "8.00",
+   "period": "Helmikuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
   },
   {
    "event_key": "konecranes-oyj-yhtiokokous-varsinainen-2027",
@@ -3038,6 +2973,19 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "cn-cpi-2027-04",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-04-09",
+   "event_time": "4.30",
+   "period": "Maaliskuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "componenta-oyj-yhtiokokous-varsinainen-2027",
    "company": "Componenta Oyj",
    "event_type": "yhtiokokous",
@@ -3145,6 +3093,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-04",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-04-14",
+   "event_time": "8.00",
+   "period": "Maaliskuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "framery-group-oyj-yhtiokokous-varsinainen-2027",
    "company": "Framery Group Oyj",
    "event_type": "yhtiokokous",
@@ -3238,6 +3199,19 @@
    "status": "vahvistettu",
    "series": "us_vahittais",
    "source": "census",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-talous-2027-04",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-04-16",
+   "event_time": "5.00",
+   "period": "Q1/2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -4117,6 +4091,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-tyottomyys-2027-04",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-04-28",
+   "event_time": "8.00",
+   "period": "Maaliskuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "aktia-pankki-oyj-tulos-q1-2027",
    "company": "Aktia Pankki Oyj",
    "event_type": "tulos",
@@ -4374,6 +4361,19 @@
    "status": "vahvistettu",
    "series": "ea_bkt",
    "source": "eurostat",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-04",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-04-30",
+   "event_time": "4.30",
+   "period": "Huhtikuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -4801,6 +4801,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "cn-cpi-2027-05",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-05-12",
+   "event_time": "4.30",
+   "period": "Huhtikuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "elecster-oyj-tulos-q1-2027",
    "company": "Elecster Oyj",
    "event_type": "tulos",
@@ -4924,6 +4937,32 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-05",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-05-14",
+   "event_time": "8.00",
+   "period": "Huhtikuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-talous-2027-05",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-05-18",
+   "event_time": "5.00",
+   "period": "Huhtikuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "qpr-software-yhtiokokous-varsinainen-2027",
    "company": "QPR Software",
    "event_type": "yhtiokokous",
@@ -4943,6 +4982,45 @@
    "period": "Osingon irtoamispäivä",
    "event_key": "mandatum-oyj-osinko-2027-05-21",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "fi-tyottomyys-2027-05",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-05-26",
+   "event_time": "8.00",
+   "period": "Huhtikuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-bkt-2027-05",
+   "company": "Suomen BKT",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-05-28",
+   "event_time": "8.00",
+   "period": "Q1/2027",
+   "status": "vahvistettu",
+   "series": "fi_bkt",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-05",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-05-31",
+   "event_time": "4.30",
+   "period": "Toukokuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
+   "origin": "makro"
   },
   {
    "event_key": "ea-inflaatio-2027-06",
@@ -5020,6 +5098,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "cn-cpi-2027-06",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-06-09",
+   "event_time": "4.30",
+   "period": "Toukokuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "puuilo-oyj-tulos-q1-2027",
    "company": "Puuilo Oyj",
    "event_type": "tulos",
@@ -5082,6 +5173,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-06",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-06-14",
+   "event_time": "8.00",
+   "period": "Toukokuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "ea-teollisuus-2027-06",
    "company": "Euroalueen teollisuustuotanto",
    "event_type": "makro",
@@ -5092,6 +5196,19 @@
    "status": "vahvistettu",
    "series": "ea_teollisuus",
    "source": "eurostat",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-talous-2027-06",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-06-15",
+   "event_time": "5.00",
+   "period": "Toukokuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -5118,6 +5235,32 @@
    "status": "vahvistettu",
    "series": "boe",
    "source": "boe",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-tyottomyys-2027-06",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-06-22",
+   "event_time": "8.00",
+   "period": "Toukokuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-06",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-06-30",
+   "event_time": "4.30",
+   "period": "Kesäkuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -5170,6 +5313,19 @@
    "status": "vahvistettu",
    "series": "ea_vahittais",
    "source": "eurostat",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-cpi-2027-07",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-07-09",
+   "event_time": "4.30",
+   "period": "Kesäkuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -5227,6 +5383,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-07",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-07-14",
+   "event_time": "8.00",
+   "period": "Kesäkuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "nordea-bank-abp-tulos-h1-2027",
    "company": "Nordea Bank Abp",
    "event_type": "tulos",
@@ -5280,6 +5449,19 @@
    "status": "vahvistettu",
    "series": "us_ppi",
    "source": "bls_ppi",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-talous-2027-07",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-07-15",
+   "event_time": "5.00",
+   "period": "Q2/2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -5865,6 +6047,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-tyottomyys-2027-07",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-07-28",
+   "event_time": "8.00",
+   "period": "Kesäkuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "harvia-oyj-tulos-h1-2027",
    "company": "Harvia Oyj",
    "event_type": "tulos",
@@ -5938,6 +6133,19 @@
    "status": "vahvistettu",
    "series": "ea_bkt",
    "source": "eurostat",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-07",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-07-31",
+   "event_time": "4.30",
+   "period": "Heinäkuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -6160,6 +6368,19 @@
    "status": "vahvistettu",
    "series": "us_tyollisyys",
    "source": "bls_empsit",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-cpi-2027-08",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-08-09",
+   "event_time": "4.30",
+   "period": "Heinäkuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -6475,6 +6696,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-08",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-08-13",
+   "event_time": "8.00",
+   "period": "Heinäkuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "us-vahittais-2027-08",
    "company": "Yhdysvaltain vähittäiskauppa",
    "event_type": "makro",
@@ -6485,6 +6719,19 @@
    "status": "vahvistettu",
    "series": "us_vahittais",
    "source": "census",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-talous-2027-08",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-08-16",
+   "event_time": "5.00",
+   "period": "Heinäkuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -6658,6 +6905,45 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "fi-tyottomyys-2027-08",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-08-24",
+   "event_time": "8.00",
+   "period": "Heinäkuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-bkt-2027-08",
+   "company": "Suomen BKT",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-08-27",
+   "event_time": "8.00",
+   "period": "Q2/2027",
+   "status": "vahvistettu",
+   "series": "fi_bkt",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-08",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-08-31",
+   "event_time": "4.30",
+   "period": "Elokuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "ea-inflaatio-2027-09",
    "company": "Euroalueen inflaatio, ennakko",
    "event_type": "makro",
@@ -6723,6 +7009,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "cn-cpi-2027-09",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-09-09",
+   "event_time": "4.30",
+   "period": "Elokuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "puuilo-oyj-tulos-h1-2027",
    "company": "Puuilo Oyj",
    "event_type": "tulos",
@@ -6772,6 +7071,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-inflaatio-2027-09",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-09-14",
+   "event_time": "8.00",
+   "period": "Elokuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "fed-2027-09",
    "company": "Fedin korkopäätös",
    "event_type": "korko",
@@ -6811,6 +7123,32 @@
    "origin": "makro"
   },
   {
+   "event_key": "cn-talous-2027-09",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-09-16",
+   "event_time": "5.00",
+   "period": "Elokuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-tyottomyys-2027-09",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-09-21",
+   "event_time": "8.00",
+   "period": "Elokuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "boj-2027-09",
    "company": "Japanin keskuspankin korkopäätös",
    "event_type": "korko",
@@ -6821,6 +7159,19 @@
    "status": "vahvistettu",
    "series": "boj",
    "source": "boj",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-09",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-09-30",
+   "event_time": "4.30",
+   "period": "Syyskuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
    "origin": "makro"
   },
   {
@@ -6886,6 +7237,32 @@
    "status": "vahvistettu",
    "series": "us_cpi",
    "source": "bls_cpi",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-cpi-2027-10",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-10-14",
+   "event_time": "4.30",
+   "period": "Syyskuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-inflaatio-2027-10",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-10-14",
+   "event_time": "8.00",
+   "period": "Syyskuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
    "origin": "makro"
   },
   {
@@ -6986,6 +7363,19 @@
    "status": "vahvistettu",
    "source": "ir_inve",
    "origin": "yhtiot"
+  },
+  {
+   "event_key": "cn-talous-2027-10",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-10-20",
+   "event_time": "5.00",
+   "period": "Q3/2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
+   "origin": "makro"
   },
   {
    "event_key": "fiskars-tulos-q3-2027",
@@ -7281,6 +7671,19 @@
    "status": "vahvistettu",
    "announced": "2026-10-23 05:30:00 +0000",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "fi-tyottomyys-2027-10",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-10-26",
+   "event_time": "8.00",
+   "period": "Syyskuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
   },
   {
    "event_key": "citycon-oyj-tulos-q3-2027",
@@ -7878,6 +8281,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "cn-pmi-2027-10",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-10-31",
+   "event_time": "3.30",
+   "period": "Lokakuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "auroora-yhtiot-oyj-tulos-q3-2027",
    "company": "Auroora Yhtiöt Oyj",
    "event_type": "tulos",
@@ -8238,6 +8654,19 @@
    "origin": "makro"
   },
   {
+   "event_key": "cn-cpi-2027-11",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-11-10",
+   "event_time": "3.30",
+   "period": "Lokakuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "eu-sie-tulos-2027-q4",
    "company": "Siemens",
    "event_type": "tulos",
@@ -8298,6 +8727,32 @@
    "origin": "makro"
   },
   {
+   "event_key": "cn-talous-2027-11",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-11-15",
+   "event_time": "4.00",
+   "period": "Lokakuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-inflaatio-2027-11",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-11-15",
+   "event_time": "8.00",
+   "period": "Lokakuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
    "event_key": "us-vahittais-2027-11",
    "company": "Yhdysvaltain vähittäiskauppa",
    "event_type": "makro",
@@ -8324,6 +8779,45 @@
    "origin": "makro"
   },
   {
+   "event_key": "fi-tyottomyys-2027-11",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-11-23",
+   "event_time": "8.00",
+   "period": "Lokakuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-bkt-2027-11",
+   "company": "Suomen BKT",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-11-26",
+   "event_time": "8.00",
+   "period": "Q3/2027",
+   "status": "vahvistettu",
+   "series": "fi_bkt",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-11",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-11-30",
+   "event_time": "3.30",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "ea-inflaatio-2027-12",
    "company": "Euroalueen inflaatio, ennakko",
    "event_type": "makro",
@@ -8337,6 +8831,58 @@
    "origin": "makro"
   },
   {
+   "event_key": "ea-tyottomyys-2027-12",
+   "company": "Euroalueen työttömyys",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-12-02",
+   "event_time": "12.00",
+   "period": "Lokakuu 2027",
+   "status": "vahvistettu",
+   "series": "ea_tyottomyys",
+   "source": "eurostat",
+   "origin": "makro"
+  },
+  {
+   "event_key": "us-tyollisyys-2027-12",
+   "company": "Yhdysvaltain työllisyysraportti",
+   "event_type": "makro",
+   "region": "usa",
+   "event_date": "2027-12-03",
+   "event_time": "15.30",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "us_tyollisyys",
+   "source": "bls_empsit",
+   "origin": "makro"
+  },
+  {
+   "event_key": "ea-vahittais-2027-12",
+   "company": "Euroalueen vähittäiskauppa",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-12-06",
+   "event_time": "12.00",
+   "period": "Lokakuu 2027",
+   "status": "vahvistettu",
+   "series": "ea_vahittais",
+   "source": "eurostat",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-cpi-2027-12",
+   "company": "Kiinan kuluttajahinnat",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-12-09",
+   "event_time": "3.30",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_cpi",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
    "event_key": "puuilo-oyj-tulos-q3-2027",
    "company": "Puuilo Oyj",
    "event_type": "tulos",
@@ -8345,6 +8891,149 @@
    "status": "vahvistettu",
    "announced": "2026-12-10 06:30:00 +0000",
    "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "us-cpi-2027-12",
+   "company": "Yhdysvaltain kuluttajahinnat (CPI)",
+   "event_type": "makro",
+   "region": "usa",
+   "event_date": "2027-12-10",
+   "event_time": "15.30",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "us_cpi",
+   "source": "bls_cpi",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-inflaatio-2027-12",
+   "company": "Suomen kuluttajahinnat",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-12-14",
+   "event_time": "8.00",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_inflaatio",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "ea-teollisuus-2027-12",
+   "company": "Euroalueen teollisuustuotanto",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-12-15",
+   "event_time": "12.00",
+   "period": "Lokakuu 2027",
+   "status": "vahvistettu",
+   "series": "ea_teollisuus",
+   "source": "eurostat",
+   "origin": "makro"
+  },
+  {
+   "event_key": "us-ppi-2027-12",
+   "company": "Yhdysvaltain tuottajahinnat (PPI)",
+   "event_type": "makro",
+   "region": "usa",
+   "event_date": "2027-12-15",
+   "event_time": "15.30",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "us_ppi",
+   "source": "bls_ppi",
+   "origin": "makro"
+  },
+  {
+   "event_key": "us-vahittais-2027-12",
+   "company": "Yhdysvaltain vähittäiskauppa",
+   "event_type": "makro",
+   "region": "usa",
+   "event_date": "2027-12-15",
+   "event_time": "15.30",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "us_vahittais",
+   "source": "census",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-talous-2027-12",
+   "company": "Kiinan teollisuustuotanto ja vähittäiskauppa",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-12-15",
+   "event_time": "4.00",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_talous",
+   "source": "nbs",
+   "origin": "makro"
+  },
+  {
+   "event_key": "boe-2027-12",
+   "company": "Englannin pankin korkopäätös",
+   "event_type": "korko",
+   "region": "eurooppa",
+   "event_date": "2027-12-16",
+   "event_time": "14.00",
+   "period": "Ohjauskorko",
+   "status": "vahvistettu",
+   "series": "boe",
+   "source": "boe",
+   "origin": "makro"
+  },
+  {
+   "event_key": "ekp-2027-12",
+   "company": "EKP:n korkopäätös",
+   "event_type": "korko",
+   "region": "eurooppa",
+   "event_date": "2027-12-16",
+   "event_time": "15.15",
+   "period": "Ohjauskorot ja lehdistötilaisuus",
+   "status": "vahvistettu",
+   "series": "ekp",
+   "source": "ekp",
+   "origin": "makro"
+  },
+  {
+   "event_key": "boj-2027-12",
+   "company": "Japanin keskuspankin korkopäätös",
+   "event_type": "korko",
+   "region": "aasia",
+   "event_date": "2027-12-17",
+   "event_time": "",
+   "period": "Ohjauskorko",
+   "status": "vahvistettu",
+   "series": "boj",
+   "source": "boj",
+   "origin": "makro"
+  },
+  {
+   "event_key": "fi-tyottomyys-2027-12",
+   "company": "Suomen työttömyys (työvoimatutkimus)",
+   "event_type": "makro",
+   "region": "eurooppa",
+   "event_date": "2027-12-22",
+   "event_time": "8.00",
+   "period": "Marraskuu 2027",
+   "status": "vahvistettu",
+   "series": "fi_tyottomyys",
+   "source": "tilastokeskus",
+   "origin": "makro"
+  },
+  {
+   "event_key": "cn-pmi-2027-12",
+   "company": "Kiinan ostopäällikköindeksi (NBS)",
+   "event_type": "makro",
+   "region": "aasia",
+   "event_date": "2027-12-31",
+   "event_time": "3.30",
+   "period": "Joulukuu 2027",
+   "status": "vahvistettu",
+   "series": "cn_pmi",
+   "source": "nbs",
+   "origin": "makro"
   },
   {
    "event_key": "verkkokauppa-com-oyj-tulos-fy-2027",
