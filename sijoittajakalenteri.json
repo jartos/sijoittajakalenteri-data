@@ -2,9 +2,9 @@
  "_ohje": "SalkunRakentajan sijoittajakalenteri. Lähteet: Nasdaq Helsingin yhtiötiedotteet, keskuspankkien ja tilastovirastojen viralliset julkaisukalenterit sekä yhtiöiden omat sijoittajasivut.",
  "schema_version": 1,
  "haettu": {
-  "nasdaq_helsinki": "2026-12-31T01:03:20+00:00",
+  "nasdaq_helsinki": "2027-01-01T01:03:28+00:00",
   "makro": "2026-12-01T03:11:31+00:00",
-  "yhtiot": "2026-12-31T01:03:33+00:00"
+  "yhtiot": "2027-01-01T01:03:43+00:00"
  },
  "events": [
   {
@@ -1397,7 +1397,7 @@
    "event_date": "2027-02-12",
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-31 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2019,6 +2019,16 @@
    "period": "Tilinpäätöstiedote 2026",
    "status": "vahvistettu",
    "announced": "2026-11-20 10:35:14 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "tecnotree-oyj-tulos-fy-2026",
+   "company": "Tecnotree Oyj",
+   "event_type": "tulos",
+   "event_date": "2027-02-26",
+   "period": "Tilinpäätöstiedote 2026",
+   "status": "vahvistettu",
+   "announced": "2026-12-31 12:30:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -2865,6 +2875,16 @@
    "origin": "makro"
   },
   {
+   "event_key": "tecnotree-oyj-yhtiokokous-varsinainen-2027",
+   "company": "Tecnotree Oyj",
+   "event_type": "yhtiokokous",
+   "event_date": "2027-04-05",
+   "period": "Varsinainen yhtiökokous 2027",
+   "status": "arvio",
+   "announced": "2026-12-31 12:30:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
    "event_key": "nokia-yhtiokokous-varsinainen-2027",
    "company": "Nokia",
    "event_type": "yhtiokokous",
@@ -3433,16 +3453,6 @@
    "origin": "nasdaq_helsinki"
   },
   {
-   "event_key": "koskisen-oyj-yhtiokokous-varsinainen-2027",
-   "company": "Koskisen Oyj",
-   "event_type": "yhtiokokous",
-   "event_date": "2027-04-22",
-   "period": "Varsinainen yhtiökokous 2027",
-   "status": "vahvistettu",
-   "announced": "2026-12-14 07:00:00 +0000",
-   "origin": "nasdaq_helsinki"
-  },
-  {
    "event_key": "lamor-corporation-oyj-yhtiokokous-varsinainen-2027",
    "company": "Lamor Corporation Oyj",
    "event_type": "yhtiokokous",
@@ -3708,6 +3718,16 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "koskisen-oyj-yhtiokokous-varsinainen-2027",
+   "company": "Koskisen Oyj",
+   "event_type": "yhtiokokous",
+   "event_date": "2027-04-26",
+   "period": "Varsinainen yhtiökokous 2027",
+   "status": "arvio",
+   "announced": "2026-12-31 07:00:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
    "event_key": "wulff-yhtiot-oyj-tulos-q1-2027",
    "company": "Wulff-Yhtiöt Oyj",
    "event_type": "tulos",
@@ -3805,6 +3825,16 @@
    "period": "Osavuosikatsaus Q1/2027",
    "status": "vahvistettu",
    "announced": "2026-10-28 06:10:08 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
+   "event_key": "tecnotree-oyj-tulos-q1-2027",
+   "company": "Tecnotree Oyj",
+   "event_type": "tulos",
+   "event_date": "2027-04-27",
+   "period": "Osavuosikatsaus Q1/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-31 12:30:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -4864,7 +4894,7 @@
    "event_date": "2027-05-14",
    "period": "Osavuosikatsaus Q1/2027",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-31 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -5931,6 +5961,16 @@
    "origin": "nasdaq_helsinki"
   },
   {
+   "event_key": "tecnotree-oyj-tulos-h1-2027",
+   "company": "Tecnotree Oyj",
+   "event_type": "tulos",
+   "event_date": "2027-08-03",
+   "period": "Puolivuosikatsaus H1/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-31 12:30:00 +0000",
+   "origin": "nasdaq_helsinki"
+  },
+  {
    "event_key": "eq-oyj-tulos-h1-2027",
    "company": "eQ Oyj",
    "event_type": "tulos",
@@ -6378,7 +6418,7 @@
    "event_date": "2027-08-13",
    "period": "Puolivuosikatsaus 1-6/2027",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-31 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
@@ -7181,6 +7221,16 @@
    "status": "vahvistettu",
    "source": "ir_saab",
    "origin": "yhtiot"
+  },
+  {
+   "event_key": "tecnotree-oyj-tulos-q3-2027",
+   "company": "Tecnotree Oyj",
+   "event_type": "tulos",
+   "event_date": "2027-10-26",
+   "period": "Osavuosikatsaus Q3/2027",
+   "status": "vahvistettu",
+   "announced": "2026-12-31 12:30:00 +0000",
+   "origin": "nasdaq_helsinki"
   },
   {
    "event_key": "tieto-oyj-tulos-q3-2027",
@@ -8205,7 +8255,7 @@
    "event_date": "2027-11-12",
    "period": "Osavuosikatsaus Q3/2027",
    "status": "vahvistettu",
-   "announced": "",
+   "announced": "2026-12-31 07:00:00 +0000",
    "origin": "nasdaq_helsinki"
   },
   {
